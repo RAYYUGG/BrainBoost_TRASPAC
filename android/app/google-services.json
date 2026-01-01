@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "177340469064",
+    "project_id": "brainboost-app-800c3",
+    "storage_bucket": "brainboost-app-800c3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:177340469064:android:7a206f46995c771c412d7d",
+        "android_client_info": {
+          "package_name": "com.example.brainboost_new"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA44SqvNW3am7j1Azzwp_Sd4SCz2RuCr9Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
